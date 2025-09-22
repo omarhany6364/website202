@@ -1,0 +1,1072 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital@0;1&display=swap');
+*{
+    margin: 0px;
+    font-family: "Roboto", sans-serif;;
+}
+nav{
+    background-color: #ffffff;
+    padding: 20px;
+    position: fixed;
+    left: 0px;
+    right: 0px;
+    top: 0px;
+    z-index: 1;
+} 
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    justify-content:flex-end;
+} 
+nav ul li{
+    display: inline-block;
+} 
+nav ul li a{
+    text-decoration: none;
+    color: #444;
+    font-weight: bold; 
+} 
+nav ul li a:hover{
+    color: #f25454;
+    transition: 0.3s;
+}
+.logo {
+    margin-right: auto;
+}
+header{
+    position: relative;
+    width: 100%;
+}
+header img{
+    width: 100%;  
+    display: block;
+}
+header h1{
+    color: #fff;
+    font-weight: bold;
+    font-size: 5rem;   
+    position: absolute;
+    top: 50%;
+    left: 55%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+}
+.About{
+    font-size: 40px;
+    position: relative;
+    text-align: center;
+    margin-top: 5%;
+} 
+.About::before{
+    content: "A";
+    position: absolute;
+    font-size: 120px;
+    color: rgba(0, 0, 0,0.1);
+      top: 50%;
+      left: 50%;
+     transform: translate(-50%, -50%);
+}
+ .hr1{
+    position: relative;
+ }
+.hr1 hr{
+width: 100px;
+border: 1px solid gray;
+position: absolute;
+left: 47%;
+}
+.text{
+ text-align: center;
+ color: #444;
+ line-height: 2;
+ font-size: 18px;
+} 
+
+.skill {
+margin-top: 50x;
+
+}
+ .skill-name {
+ font-size: 16px;
+ margin-bottom: 5px;
+ display: flex;
+ gap: 60px;
+ }
+
+.progress {
+ background: #e9ecef;
+ border-radius: 50px;
+ height: 6px;
+ width: 40%;
+ overflow: hidden;   
+}
+
+ .progress-bar {
+  height: 100%;
+  background: #f87171; /* لون الأحمر الفاتح */
+  width: 0;
+  border-radius: 50px;
+  transition: width 1s ease-in-out;
+    }
+
+.des{
+    margin-top: 30px;
+    color: #444;
+    font-size: 16px;
+    line-height: 2;
+    margin-left: 30px;
+    position: relative;
+}    
+.des p{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(0% , -50%);
+    padding-bottom: 220px;
+}
+/* الخلفية */
+.mission {
+  background-image: url('mission.jpg');
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  padding: 80px 0; /* مسافة علشان المحتوى يظهر */
+  color: white; /* خلي النص أبيض */
+  text-align: center;
+}
+
+/* توزيع الأيقونات */
+.features {
+  display: flex;
+  justify-content: space-around;
+  gap: 60px; /* المسافة بين العناصر */
+  flex-wrap: wrap; /* عشان يكون Responsive */
+}
+
+.feature-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.feature-box:hover i,
+.feature-box:hover p {
+  color: #f25454;
+  transition: 0.3s;
+}
+.feature-box p{
+    text-transform: capitalize;
+}
+.feature-box i {
+  font-size: 50px !important;
+  margin-bottom: 10px;
+  color: white;
+}
+
+.feature-box p {
+  font-size: 18px;
+  font-weight: bold;
+}
+.our-mission {
+  background: transparent; /* الخلفية هتكون شفافة لأن الصورة في الجزء اللي تحت */
+  color: white; /* أو أسود حسب الخلفية */
+  padding: 60px 10%;
+}
+
+.our-mission .container {
+  display: flex;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap; /* عشان يبقى Responsive على الموبايل */
+}
+
+.mission-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.mission-text h2 {
+  font-size: 32px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.mission-text p {
+  line-height: 1.8;
+  max-width: 550px;
+  font-weight: bold;
+}
+
+.mission-list {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  min-width: 300px;
+  font-size: 30px;
+}
+
+.mission-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.mission-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  position: relative;
+  padding-left: 25px;
+}
+.team{
+    position: relative;
+    text-align: center;
+    font-weight: bold;
+    margin-top: 60px;
+    font-size: 40px;
+}
+.team::before{
+    position: absolute;
+    content: "o";
+    font-size: 120px;
+    left: 50%;
+    color: rgba(0, 0, 0, 0.1);
+    transform: translate(-50% , -40%);
+} 
+.team-text{
+    text-align: center;
+    color: #444;
+    font-size: 18px;
+    margin-bottom: 30px;
+    margin-top: 10px;
+}
+
+.cards-container{
+    display: flex;
+    justify-content: space-around;
+
+}
+/* تنسيق البطاقة الأساسي */
+.team-card {
+  width: 250px; /* أو أي عرض مناسب */
+  height: 350px; /* أو أي ارتفاع مناسب */
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.team-card:hover {
+  transform: scale(1.05); /* تأثير بسيط عند الـ Hover */
+}
+
+/* تنسيق الصورة */
+.card-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover; /* عشان الصورة تملأ المساحة بدون تشويه */
+}
+
+/* تنسيق معلومات الشخص */
+.card-info {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px;
+  background-color: #fff;
+  text-align: center;
+  z-index: 2; /* عشان يكون فوق الـ overlay */
+}
+
+.card-info h3 {
+  margin: 0 0 5px;
+  color: #333;
+}
+
+.card-info p {
+  margin: 0;
+  color: #777;
+}
+
+/* تنسيق طبقة الـ Overlay (التأثير الشفاف) */
+.card-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 0, 0, 0.7); /* لون أحمر شبه شفاف */
+  opacity: 0; /* الطبقة مخفية في البداية */
+  transition: opacity 0.5s ease;
+  z-index: 3;
+}
+
+/* تنسيق الأيقونات الاجتماعية */
+.social-icons {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  display: flex;
+  gap: 15px;
+  opacity: 0; /* الأيقونات مخفية في البداية */
+  transition: opacity 0.5s ease;
+}
+
+.social-icons a {
+  color: #fff;
+  font-size: 24px;
+  transition: color 0.3s;
+}
+
+.social-icons a:hover {
+  color: #ddd;
+}
+
+/* التأثير اللي بيحصل لما تمرر الماوس على البطاقة */
+.team-card:hover .card-overlay {
+  opacity: 1; /* إظهار طبقة الـ Overlay */
+}
+
+.team-card:hover .social-icons {
+  opacity: 1; /* إظهار الأيقونات */
+} 
+.Recent-section{
+    text-align: center;
+    margin-top: 30px;
+    position: relative;
+    font-size: 40px;
+} 
+.Recent-section::before{
+    content: "R";
+    font-size: 120px;
+    color: rgba(0, 0, 0, 0.1);
+    position: absolute;
+    transform: translate(-50% , -30%);
+    left: 50%;
+}
+.recent-text{
+    text-align: center;
+    color: #444;
+    font-size: 20px;
+    margin-bottom: 50px;
+    line-height: 2;
+}
+
+.card-container2 {
+  display: flex; /* يجعل الحاوية حاوية فليكس */
+  flex-wrap: wrap; /* يسمح للبطاقات بالانتقال إلى السطر التالي */
+  gap: 20px; /* يضيف مسافة بين البطاقات */
+  justify-content: center; /* يوسّط البطاقات أفقيًا */
+ 
+}
+.card {
+position: relative;
+ width: 350px;/* طريقة مرنة لتحديد العرض */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* يضيف ظلًا خفيفًا */
+  border-radius: 8px; /* يجعل زوايا البطاقة دائرية */
+  overflow: hidden; /* يخفي المحتوى الذي يتجاوز الحدود الدائرية */
+}
+
+.card img {
+  width: 100%; /* يجعل الصورة تملأ عرض البطاقة بالكامل */
+  height: auto; /* يحافظ على أبعاد الصورة */
+  display: block; /* يزيل أي مساحة إضافية أسفل الصورة */
+  object-fit: cover;
+}
+/* تنسيقات الـ overlay */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.9);
+    opacity: 0;
+    /* التعديلات هنا */
+    transform: translateY(100%); /* تبدأ من أسفل الكارد */
+    transition: opacity 0.3s ease-in-out, transform 0.3s ease-in-out; /* إضافة transition للـ transform */
+    /* ... بقية التنسيقات زي ما هي ... */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+/* التأثير اللي بيظهر عند الـ hover */
+.card:hover .overlay {
+    opacity: 1;
+    /* التعديل هنا */
+    transform: translateY(0); /* ترجع لمكانها الطبيعي */
+}
+
+
+.overlay h3{
+    color: #333;
+    line-height: 2;
+}
+
+
+.ideas-section {
+  display: flex; /* لتفعيل flexbox */
+  justify-content: center; /* لتوسيط المحتوى أفقيًا */
+  align-items: center; /* لتوسيط المحتوى عموديًا */
+   /* لون الخلفية الفاتح */
+  padding: 50px 20px; /* مساحة داخلية لإعطاء مساحة للتنفس */
+  border-radius: 8px; /* حواف دائرية خفيفة */
+ /* ظل خفيف لتحسين المظهر */
+  width: 100%; /* تأكد من أنه يملأ المساحة المتاحة */
+  box-sizing: border-box; /* لضمان أن ال padding لا يزيد من عرض العنصر */
+  margin-top: 60px;
+  margin-bottom: 40px;
+}
+
+.ideas-section p {
+  font-size: 1.5rem; /* حجم الخط للنص */
+  color: #333; /* لون النص */
+  margin: 0 20px 0 0; /* إزالة الهامش الافتراضي للنص وإضافة مساحة بينه وبين الزر */
+  font-weight: 500; /* وزن الخط */
+}
+
+.contact-button {
+  background-color: #f45b5b; /* لون الخلفية للزر */
+  color: #fff; /* لون النص في الزر */
+  border: none; /* إزالة الحدود */
+  padding: 12px 25px; /* مساحة داخلية للزر */
+  font-size: 1rem; /* حجم الخط في الزر */
+  cursor: pointer; /* تغيير شكل المؤشر عند الوقوف عليه */
+  border-radius: 5px; /* حواف دائرية للزر */
+  transition: background-color 0.3s ease; /* تأثير انتقال سلس للون الخلفية */
+}
+
+.contact-button:hover {
+  background-color: #e24a4a; /* لون الزر عند الوقوف عليه */
+}
+
+.service{
+    position: relative;
+    text-align: center;
+    font-size: 40px;
+} 
+.service::before{
+    position: absolute;
+    content: "S";
+    font-size: 100px;
+    color: rgba(0, 0, 0, 0.1);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+.service-text{
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+    line-height: 2;
+    font-size: 20px;
+}
+
+
+
+
+/* تنسيقات الجسم والخلفية */
+body {
+    background-color: #fcfcfc;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* الحاوية الرئيسية */
+.features-container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 80px auto;
+}
+
+/* الصفوف */
+.features-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start; /* لضمان محاذاة كل العناصر في بداية السطر */
+    margin-bottom: 40px; /* المسافة بين الصفوف */
+}
+
+/* كل مربع */
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px;
+    flex: 1 1 30%; /* كل مربع يأخذ حوالي 30% من عرض الصف */
+    margin: 0 15px; /* المسافة بين المربعات */
+    border-radius: 4px;
+    box-sizing: border-box; /* لضمان أن ال padding لا يؤثر على العرض الكلي */
+}
+
+/* الأيقونة */
+.feature-item i {
+    font-size: 35px;
+    color:  #f25454; /* لون أحمر مطابق للصورة */
+    margin-bottom: 20px;
+}
+
+/* العنوان */
+.feature-item h3 {
+    font-size: 23px;
+    font-weight: bold;
+    color: #000000; /* لون رمادي داكن */
+    margin: 0;
+    margin-bottom: 10px;
+    line-height: 1.2;
+}
+.feature-item h3:hover{
+    color: #f25454;
+    transition: 0.3s;
+}
+
+/* النص */
+.feature-item p {
+    font-size: 14px;
+    color: #444; /* لون رمادي فاتح */
+    line-height: 1.6;
+    margin: 0;
+} 
+.Client{
+    text-align: center;
+    position: relative;
+    font-size: 40px;
+} 
+.Client::before{
+    position: absolute;
+    content: "C";
+    font-size: 100px;
+    color: rgba(0, 0, 0,0.1);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+} 
+.client-text{
+    text-align: center;
+    color: #333;
+      margin-top: 20px;
+    line-height: 2;
+    font-size: 20px;
+}
+.stats-section {
+  display: flex; /* لترتيب العناصر في صف واحد */
+  justify-content: space-around; /* لتوزيع العناصر بمسافات متساوية */
+  width: 100%; /* تحديد عرض الحاوية */
+  text-align: center; /* لمحاذاة النصوص والأيقونات في المنتصف */
+  background-color: #1f1f1f;
+}
+
+.stat-card {
+  display: flex;
+  flex-direction: column; /* لترتيب العناصر عموديًا داخل كل كارت */
+  align-items: center;
+  padding: 20px;
+}
+
+.icon {
+  font-size: 3em; /* حجم الأيقونة */
+  color: #f25454; /* لون الأيقونة */
+  margin-bottom: 15px;
+}
+
+.number {
+  font-size: 3.5em; /* حجم الرقم */
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #fff;
+}
+
+.label {
+  font-size: 1.1em; /* حجم النص التوضيحي */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+}
+
+.blog{
+    text-align: center;
+    font-size: 40px;
+    position: relative;
+    margin-top: 50px;
+}
+.blog::before{
+    content: "B";
+    position: absolute;
+    font-size: 100px;
+    color: rgba(0, 0, 0, 0.1);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+} 
+.Blog-text{
+   text-align: center;
+    color: #333;
+      margin-top: 20px;
+    line-height: 2;
+    font-size: 20px;
+} 
+
+
+.card {
+  width: 350px;
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.2);
+}
+
+.image-container {
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.category {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background-color: #ff69b4; /* اللون الوردي */
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 4px;
+  font-size: 0.8em;
+  font-weight: bold;
+}
+
+.card-content {
+  padding: 20px;
+}
+
+.meta-info {
+  font-size: 0.9em;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.title {
+  font-size: 1.5em;
+  color: #333;
+  margin: 0 0 10px 0;
+}
+
+.description {
+  font-size: 1em;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.read-more {
+  display: inline-block;
+  color: #ff69b4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.read-more:hover {
+  text-decoration: underline;
+} 
+
+.card-container20{
+    display: flex;
+    justify-content: space-around;
+    gap: 20px;
+    margin-top: 60px;
+    flex-wrap: wrap;
+} 
+
+
+.pricing-section {
+    padding: 50px 0;
+    text-align: center;
+    background: url("/Task2/img/pricing.jpg");
+    background-size: cover;
+    margin-top: 50px;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.section-description {
+    color: #666;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1.6;
+    color: #fff;
+    font-size: 18px;
+}
+
+/* Pricing Cards Container */
+.pricing-cards {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+/* Individual Card Styling */
+.pricing-card {
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 300px;
+    text-align: center;
+    position: relative; /* For the "popular" ribbon */
+    transition: transform 0.3s ease-in-out;
+}
+
+.pricing-card:hover {
+    transform: translateY(-10px);
+}
+
+.card-header h3 {
+    font-size: 24px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+    color: #333;
+}
+
+.price {
+    font-size: 48px;
+    font-weight: bold;
+    color: #ff5722;
+    margin: 0;
+}
+
+.month {
+    color: #999;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+/* Popular Ribbon Styling */
+.popular-ribbon {
+    position: absolute;
+    top: 0;
+    right: 0;
+    background-color: #ff5722;
+    color: #fff;
+    padding: 5px 15px;
+    font-size: 14px;
+    font-weight: bold;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%);
+    transform: rotate(45deg) translate(25%, -20%);
+    transform-origin: 100% 0%;
+}
+
+/* Features List Styling */
+.features-list {
+    list-style: none;
+    padding: 0;
+    margin: 20px 0;
+}
+
+.features-list li {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+.features-list li:last-child {
+    border-bottom: none;
+}
+
+/* Purchase Button Styling */
+.purchase-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ff5722;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 50px;
+    font-weight: bold;
+    transition: background-color 0.3s ease-in-out;
+}
+
+.purchase-button:hover {
+    background-color: #e64a19;
+}
+.touch{
+    position: relative;
+    text-align: center;
+    font-size: 40px;
+    margin-top: 50px;
+} 
+
+.touch::before{
+    content: "G";
+    position: absolute;
+    font-size: 100px;
+    color: rgb(0, 0, 0,0.1);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50% , -50%);
+}
+.touch-text{
+    text-align: center;
+    color: #444;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+
+/* Main Container */
+.contact-container {
+    display: flex; /* This is the key! */
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    max-width: 1000px;
+    width: 90%;
+}
+
+/* Left Section: Contact Info */
+.contact-info {
+    padding: 40px;
+    flex: 1; /* Allows it to grow and take up space */
+}
+
+.contact-info h1 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.info-item i {
+    font-size: 1.5em;
+    color: #e74c3c; /* Red color for icons */
+    margin-right: 15px;
+    width: 30px;
+    text-align: center;
+}
+
+.info-item h2 {
+    font-size: 1.2em;
+    color: #555;
+    margin: 0 0 5px 0;
+}
+
+.info-item p {
+    margin: 0;
+    color: #777;
+}
+
+/* Right Section: Contact Form */
+.contact-form-container {
+    padding: 40px;
+    flex: 1; /* Also allows it to grow and take up space */
+    border-left: 1px solid #ddd;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-sizing: border-box; /* Crucial for consistent sizing */
+}
+
+.contact-form textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+.contact-form button {
+    background-color: #e74c3c;
+    color: #fff;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s ease;
+    display: flex;
+    align-items: center;
+}
+
+.contact-form button:hover {
+    background-color: #c0392b;
+}
+
+.contact-form button i {
+    margin-right: 10px;
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column; /* Stacks the sections vertically on smaller screens */
+    }
+
+    .contact-form-container {
+        border-left: none;
+        border-top: 1px solid #ddd;
+    }
+}
+.footer-logo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.footer-logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; /* إذا كان الشعار دائريًا */
+}
+
+/* تنسيق الأقسام الرئيسية (الأعمدة) باستخدام Flexbox */
+.footer-columns {
+    display: flex;
+    flex-wrap: wrap; /* لتنسيق الأعمدة في صفوف متعددة على الشاشات الصغيرة */
+    justify-content: space-between;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+.footer-column {
+    flex: 1; /* لتوزيع المساحة بالتساوي بين الأعمدة */
+    min-width: 250px; /* لضمان عدم تداخل المحتوى على الشاشات الصغيرة */
+    margin: 10px;
+}
+
+/* تنسيق العناوين (H2) */
+.footer-column h2 {
+    color: #ffffff; /* لون أبيض للعناوين */
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+/* تنسيق القوائم والروابط */
+.footer-column ul {
+    list-style: none; /* إزالة علامات القائمة */
+    padding: 0;
+    margin: 0;
+}
+
+.footer-column ul li {
+    margin-bottom: 10px;
+}
+
+.footer-column a {
+    color: inherit; /* لضمان أن الروابط تأخذ لون العنصر الأصلي */
+    text-decoration: none; /* إزالة خط تحت الروابط */
+    transition: color 0.3s ease; /* تأثير انتقال عند التحويم */
+}
+
+.footer-column a:hover {
+    color: #ffffff; /* تغيير اللون عند التحويم */
+}
+
+/* تنسيق حاوية الوسوم */
+.tags-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px; /* المسافة بين الوسوم */
+}
+
+/* تنسيق كل وسم */
+.tag {
+    display: inline-block;
+    padding: 8px 15px;
+    border: 1px solid #707070;
+    color: #a0a0a0;
+    text-decoration: none;
+    font-size: 0.9em;
+    border-radius: 3px;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.tag:hover {
+    background-color: #444444;
+    border-color: #888888;
+}
+
+/* تنسيق الشريط السفلي (الحقوق والأيقونات) */
+.footer-bottom {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    border-top: 1px solid #3c3c3c;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+/* تنسيق أيقونات التواصل الاجتماعي */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #a0a0a0;
+    font-size: 1.2em;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #ffffff;
+}
+
+/* تنسيق قسم الحقوق */
+.copyright p {
+    margin: 0;
+    font-size: 0.9em;
+}
+.footer-logo img{
+  background-color: #444;
+}
+
+
+/* تنسيق للشاشات الصغيرة */
+@media (max-width: 768px) {
+    .footer-columns {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .footer-column {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+}
